@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/subq-savant-1-5-cost-calculator/sitemap.xml
